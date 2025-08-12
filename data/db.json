@@ -1,0 +1,173 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "آموزش جاوااسکریپت",
+      "description": "آموزش جامع زبان برنامه‌نویسی جاوااسکریپت از مبتدی تا پیشرفته.",
+      "image": "https://via.placeholder.com/300x200",
+      "price": 500,
+      "videos": [
+        {"id": 101, "title": "معرفی جاوااسکریپت", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 102, "title": "مفاهیم پایه جاوااسکریپت", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 103, "title": "متغیرها و داده‌ها", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 104, "title": "توابع در جاوااسکریپت", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 105, "title": "شی‌گرایی در جاوااسکریپت", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "آموزش ری‌اکت",
+      "description": "آموزش طراحی رابط کاربری با فریمورک ری‌اکت.",
+      "image": "https://via.placeholder.com/300x200",
+      "price": 300,
+      "videos": [
+        {"id": 201, "title": "معرفی ری‌اکت", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 202, "title": "کامپوننت‌ها در ری‌اکت", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 203, "title": "استیت و پراپس", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 204, "title": "مدیریت رویدادها", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 205, "title": "هوک‌ها در ری‌اکت", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "آموزش پایتون",
+      "description": "آموزش زبان برنامه‌نویسی پایتون از پایه تا پیشرفته.",
+      "image": "https://via.placeholder.com/300x200",
+      "price": 400,
+      "videos": [
+        {"id": 301, "title": "معرفی پایتون", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 302, "title": "نصب و راه‌اندازی پایتون", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 303, "title": "متغیرها و انواع داده", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 304, "title": "حلقه‌ها و شرط‌ها", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 305, "title": "توابع و ماژول‌ها", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "آموزش Node.js",
+      "description": "آموزش جامع Node.js برای توسعه‌دهندگان بک‌اند.",
+      "image": "https://via.placeholder.com/300x200",
+      "price": 600,
+      "videos": [
+        {"id": 401, "title": "معرفی Node.js", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 402, "title": "نصب و راه‌اندازی Node.js", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 403, "title": "ماژول‌ها در Node.js", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 404, "title": "کار با فایل‌ها", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 405, "title": "ایجاد سرور با Express", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 406, "title": "اتصال به پایگاه داده", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "آموزش Vue.js",
+      "description": "آموزش فریمورک Vue.js برای توسعه رابط کاربری.",
+      "image": "https://via.placeholder.com/300x200",
+      "price": 450,
+      "videos": [
+        {"id": 501, "title": "معرفی Vue.js", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 502, "title": "نصب و راه‌اندازی Vue.js", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 503, "title": "کامپوننت‌ها در Vue.js", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 504, "title": "مدیریت استیت در Vue.js", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 505, "title": "روتر و Vuex", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "آموزش جاوا",
+      "description": "آموزش زبان برنامه‌نویسی جاوا برای توسعه نرم‌افزارهای مقیاس‌پذیر.",
+      "image": "https://via.placeholder.com/300x200",
+      "price": 550,
+      "videos": [
+        {"id": 601, "title": "معرفی جاوا", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 602, "title": "نصب جاوا", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 603, "title": "ساختارها در جاوا", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 604, "title": "شی‌گرایی در جاوا", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 605, "title": "مدیریت خطاها در جاوا", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "آموزش PHP",
+      "description": "آموزش زبان PHP برای توسعه وب.",
+      "image": "https://via.placeholder.com/300x200",
+      "price": 350,
+      "videos": [
+        {"id": 701, "title": "معرفی PHP", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 702, "title": "ساختارهای PHP", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 703, "title": "توابع در PHP", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 704, "title": "کار با پایگاه داده در PHP", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 705, "title": "امنیت در PHP", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "آموزش C#",
+      "description": "آموزش زبان C# برای توسعه نرم‌افزارهای ویندوز.",
+      "image": "https://via.placeholder.com/300x200",
+      "price": 480,
+      "videos": [
+        {"id": 801, "title": "معرفی C#", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 802, "title": "ساختارهای C#", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 803, "title": "شی‌گرایی در C#", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 804, "title": "مدیریت رویدادها در C#", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 805, "title": "دستکاری داده‌ها در C#", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"}
+      ]
+    },
+    {
+      "id": 9,
+      "title": "آموزش Swift",
+      "description": "آموزش زبان Swift برای توسعه اپلیکیشن‌های iOS.",
+      "image": "https://via.placeholder.com/300x200",
+      "price": 620,
+      "videos": [
+        {"id": 901, "title": "معرفی Swift", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 902, "title": "نصب Swift", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 903, "title": "ساختارهای Swift", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 904, "title": "کار با UI در Swift", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 905, "title": "کار با دیتابیس در Swift", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"}
+      ]
+    },
+    {
+      "id": 10,
+      "title": "آموزش Ruby",
+      "description": "آموزش زبان Ruby برای توسعه وب.",
+      "image": "https://via.placeholder.com/300x200",
+      "price": 350,
+      "videos": [
+        {"id": 1001, "title": "معرفی Ruby", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 1002, "title": "ساختارهای Ruby", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 1003, "title": "توابع در Ruby", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 1004, "title": "مدیریت خطاها در Ruby", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 1005, "title": "ایجاد وب‌سایت در Ruby", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"}
+      ]
+    },
+    {
+      "id": 11,
+      "title": "آموزش Go",
+      "description": "آموزش زبان Go برای توسعه نرم‌افزارهای مقیاس‌پذیر.",
+      "image": "https://via.placeholder.com/300x200",
+      "price": 570,
+      "videos": [
+        {"id": 1101, "title": "معرفی Go", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 1102, "title": "ساختارهای Go", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 1103, "title": "توابع در Go", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 1104, "title": "کار با کانال‌ها در Go", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 1105, "title": "مقیاس‌پذیری در Go", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"}
+      ]
+    },
+    {
+      "id": 12,
+      "title": "آموزش کاتلین",
+      "description": "آموزش زبان برنامه‌نویسی کاتلین برای توسعه اندروید.",
+      "image": "https://via.placeholder.com/300x200",
+      "price": 550,
+      "videos": [
+        {"id": 1201, "title": "معرفی کاتلین", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 1202, "title": "نصب و راه‌اندازی کاتلین", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 1203, "title": "متغیرها و انواع داده", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 1204, "title": "توابع و کلاس‌ها در کاتلین", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"},
+        {"id": 1205, "title": "کار با لیست‌ها و مجموعه‌ها", "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"}
+      ]
+    }
+  ]
+}

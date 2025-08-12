@@ -1,0 +1,13 @@
+.addbutton{
+    display: block;
+    background-color: #63E6BE;
+    border: none;
+    cursor: pointer;
+    width:800px;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 0 auto 100px auto;
+
+
+}

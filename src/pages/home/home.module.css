@@ -1,0 +1,125 @@
+.herosection{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 800px;
+    width: 90%;
+    margin: 0 auto;
+ }
+
+.heroimg{
+    position: relative;
+    top:-50px;
+    
+}
+.studentimg{
+    width: 500px;
+    position: absolute;
+    top:10px;
+    right:40px;
+    z-index: 5;
+}
+.number1img{
+    position: absolute;
+    top:0;
+    width: 150px;
+    top:70px;
+    right: 70px;
+    z-index: 6;
+}
+.number2img{
+    position: absolute;
+    top:0;
+    width: 200px;
+    top:550px;
+    right: 50px;
+    z-index: 6;
+}
+.number3img{
+    position: absolute;
+    top:0;
+    width:200px;
+    right: 450px;
+    top: 300px;
+    z-index: 6;
+}
+.pattern1img{
+    width:300px;
+    position: absolute;
+    top:450px;
+    right:-100px;
+}
+.pattern3img{
+    width: 500px;
+    position: absolute;
+    top:110px;
+    right: 70px;
+}
+.bigcircle{
+position: absolute;
+ width:500px;
+ height: 500px;
+ border-radius: 50%;
+ background-color: #25c794;
+ top:130px;
+ right: 50px;
+ 
+}
+.smallcircle{
+
+}
+.herotext{
+    padding-top:150px;
+    padding-right: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    gap: 20px;
+    position: relative;
+}
+.title{
+    font-size: 36px;
+  
+}
+.pattern4img{
+    width:500px;
+    position: absolute;
+    top:0px;
+    left:-200px;
+}
+.pattern2img{
+    width:500px;
+    position: absolute;
+    top:0px;
+    left:-200px;
+}
+.coursetitle{
+    font-size: 24px;
+    padding-right: 20px;
+    position: relative;
+    margin-right: 100px;
+
+}
+.coursetitle::after {
+    content: "";
+    position: absolute;
+    bottom: -20px; /* فاصله از متن */
+    left: 50%; /* قرارگیری در مرکز */
+    transform: translateX(-50%) scale(1.2); /* مرکز کردن و تغییر اندازه */
+    width: 150px; /* عرض دفرمه */
+    height: 80px; /* ارتفاع دفرمه */
+    background: linear-gradient(135deg, #25c794, #188160); /* گرادیانت زیبا */
+    border-radius: 50% 40% 60% 30%; /* دفرمه کردن گوشه‌ها */
+    z-index: -1; /* قرارگیری زیر متن */
+    opacity: 0.9; /* کمی شفافیت */
+  }
+.coursewrapper{
+    width:80%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    justify-items: end;
+    margin: 100px auto;
+    column-gap: 20px;
+    row-gap: 30px;
+ 
+
+}

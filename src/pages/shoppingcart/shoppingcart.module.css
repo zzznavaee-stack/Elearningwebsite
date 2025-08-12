@@ -1,0 +1,48 @@
+.wrapper{
+    width: 600px;
+    margin: 200px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.title{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+.free{
+    font-size: 20px;
+    color: #63E6BE ; 
+    margin-bottom: 10px;
+}
+.returnbutton{
+    background-color: #63E6BE;
+    border: 3px solid   #63E6BE;
+    padding : 10px 30px;
+    border-radius: 5px;
+    color: #fff;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+.coursetitle{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.coursedescription{
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.courseprice{
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.button{
+    background-color: #63E6BE;
+    border: 3px solid   #63E6BE;
+    padding : 10px 30px;
+    border-radius: 5px;
+    color: #fff;
+    margin-bottom: 10px;
+    cursor: pointer;
+}

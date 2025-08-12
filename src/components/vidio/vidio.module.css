@@ -1,0 +1,19 @@
+.button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+.vidiotitle{
+    font-size: 20px;
+    font-weight: lighter;
+   
+}
+.wrapper{
+    width:60%;
+    border: 3px solid #63E6BE;
+    border-radius: 100px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 50px;
+    margin: 0 auto 5px auto;
+}

@@ -1,0 +1,69 @@
+.footer {
+    background-color: #333; /* طوسی تیره */
+    color: #fff; /* سفید */
+    padding: 40px 100px;
+    font-family: "Yekan";
+    font-size: 1rem; /* اندازه فونت کلی کمی کوچک‌تر */
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1); /* سایه پایین */
+    width: 100%;
+  }
+  
+  .footerContent {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .footerSection {
+    flex: 1;
+    width:30%;
+  
+  }
+  
+  .footerTitle {
+    font-size: 1.5rem; /* فونت عنوان کمی کوچک‌تر */
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #f5f5f5;
+    text-transform: uppercase; /* حروف بزرگ */
+    letter-spacing: 1px;
+  }
+  
+  .footerList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footerItem {
+    margin: 8px 0;
+    font-size: 1.1rem; /* فونت آیتم‌ها کمی کوچک‌تر */
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .footerItem:hover {
+    color: #ff6347; /* رنگ هنگام hover */
+    transform: translateX(5px); /* حرکت به راست هنگام hover */
+  }
+  
+  .footerBottom {
+    text-align: center;
+    font-size: 1.1rem; /* فونت پایین فوتر کمی کوچک‌تر */
+    margin-top: 30px;
+    color: #bbb;
+    border-top: 1px solid #444; /* خط جداساز */
+    padding-top: 15px;
+  }
+  
+  .footerBottom a {
+    color: #ff6347;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .footerBottom a:hover {
+    text-decoration: underline;
+  }
+  
